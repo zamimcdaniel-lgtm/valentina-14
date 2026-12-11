@@ -219,7 +219,7 @@
     var nombre = $('nombre').value.replace(/\s+/g,' ').trim();
     if (!nombre) { $('error').textContent = 'Escribe tu nombre para confirmar.'; $('nombre').focus(); return; }
     $('error').textContent = '';
-    var texto = '¡Hola! Soy ' + nombre + ' y confirmo mi asistencia a los 14 de Valentina. Quedo pendiente de la ubicación. 🎉';
+    var texto = '¡Hola! Soy ' + nombre + ' y confirmo mi asistencia a los 14 de Valentina. 🎉';
     // Sin numero configurado, WhatsApp se abre con el mensaje y el invitado elige el chat
     location.href = 'https://wa.me/' + (/^\d{8,15}$/.test(ORGANIZADOR) ? ORGANIZADOR : '') + '?text=' + encodeURIComponent(texto);
   });
